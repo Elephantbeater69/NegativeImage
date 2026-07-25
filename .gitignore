@@ -1,0 +1,61 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+.mypy_cache/
+
+# Large datasets
+data/
+dataset/
+datasets/
+
+# Output files
+output/
+results/
+
+# Large model files
+*.pt
+*.pth
+*.h5
+*.onnx
+*.ckpt
+*.pkl
+*.pickle
+
+# Archives
+*.zip
+*.rar
+*.7z
